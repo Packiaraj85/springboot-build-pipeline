@@ -33,7 +33,7 @@ pipeline {
       }
       steps { 
         echo "Running Software Composition Analysis using OWASP Dependency-Check ..."
-        sh 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; mvn org.owasp:dependency-check-maven:check -DnvdApiKey="$NVD_KEY" -DnvdApiDelay=6000 -DdataDirectory=/var/jenkins_home/dependency-check-data'
+        sh 'export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64; mvn org.owasp:dependency-check-maven:check -DnvdApiKey="$NVD_KEY" -DnvdApiDelay=6000 -DdataDirectory=/tmp/dependency-check-data'
       }
     }
 
